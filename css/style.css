@@ -57,13 +57,9 @@ ul {
 
 .logo img {
   display: block;
-  width: 15%;
+  width: 25%;
   height: auto;
   border:5px;
-  .flex.container{
-    display:flex;
-    justify-content: left;
-  }
 
 }
 
@@ -73,7 +69,10 @@ ul {
 }
 
 .desktop-main-menu ul {
- /* TODO 7 https://www.w3schools.com/css/css3_flexbox.asp  */
+ display:flex;
+ justify-content:center;
+ justify-content: space-between;
+ justify-content:right;
 }
 
 .desktop-main-menu ul li {
@@ -109,7 +108,7 @@ section {
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
-   /* TODO 7 https://www.w3schools.com/cssref/pr_text_text-transform.php  */
+  text-transform: uppercase;
 }
 
 .section-inner {
