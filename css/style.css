@@ -51,8 +51,6 @@ ul {
     div.logo {
       width:auto;
       border:5px;
-      top:2553px;
-      left:1312px;
     }
     height: auto; 
 }
@@ -61,6 +59,8 @@ ul {
   display: block;
   width: 100%;
   height: auto;
+  border:5px;
+
 }
 
 /* Desktop Menu */
