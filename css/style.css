@@ -57,9 +57,13 @@ ul {
 
 .logo img {
   display: block;
-  width: 100%;
+  width: 15%;
   height: auto;
   border:5px;
+  .flex.container{
+    display:flex;
+    justify-content: left;
+  }
 
 }
 
