@@ -9,9 +9,9 @@
 }
 
 body {
-  /* TODO 1 https://www.w3schools.com/cssref/pr_font_font-family.php */
-  background: #000;
-  /* TODO 2 https://www.w3schools.com/cssref/pr_text_color.php */
+  font-family: "Source Code Pro", serif;
+  background:#000000;
+  color : #D9D9D9;
 }
 
 a {
@@ -20,7 +20,7 @@ a {
 }
 
 ul {
-  /* TODO 3 https://www.w3schools.com/cssref/pr_list-style-type.php */
+  list-style-type :none;
 }
 
 /* Header/Navbar */
@@ -34,8 +34,11 @@ ul {
   /* 
   Madani
   faire une vidéo d'explication sur flex et justify-contentles en utilisant W3school */
-  /* TODO 4 https://www.w3schools.com/css/css3_flexbox.asp */
-  /* TODO 5 https://www.w3schools.com/cssref/css3_pr_justify-content.php */
+  .flex-container {
+    display: flex;
+    justify-content:right;
+    justify-content:space-between;
+  }
 
   align-items: center;
   text-transform: uppercase;
@@ -45,7 +48,12 @@ ul {
 
 /* Logo */
 .logo {
-    /* TODO 6 https://www.w3schools.com/cssref/pr_dim_width.php */
+    div.logo {
+      width:auto;
+      border:5px;
+      top:2553px;
+      left:1312px;
+    }
     height: auto; 
 }
 
