@@ -476,3 +476,114 @@ footer ul li a:hover {
     margin-bottom: 20px;
   }
 }
+/******************************************************************************************
+   formulaire
+   ****************************************************************************************/
+   
+   .contact-clean {
+    position:relative;
+    top: 120px;
+  }
+
+  
+  
+  .contact-clean h2 {
+    margin-top: 5px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 36px;
+    color: inherit;
+  }
+  
+  .section-inner form {
+    margin-bottom: 20px;
+    animation: fadeInUp 0.5s ease-in-out 0.2s;
+    animation-fill-mode: both; /* Stop from showing at start*/
+    border: solid;
+    border-color: #fff;
+    border-radius: 10px;
+    padding: 0px 20px 5px;
+    box-shadow: 5px 5px 20px white;
+  }
+  
+  /****** Bootstrap ****/
+.invisible {
+    visibility: hidden!important;
+    color:red;
+}
+.text-danger {
+ color: red!important;
+}
+.text-valide {
+  color: lime!important;
+}
+.border-danger {
+  border: 2px solid red!important;
+}
+.border-valide {
+  border :2px solid lime!important;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+  color:black;
+}
+
+.contact-clean form .form-control {
+  background: #fff;
+  border-radius: 2px;
+  box-shadow: 1px 1px 1px rgba(0,0,0,0.05);
+  outline: none;
+  color: inherit;
+  padding-left: 12px;
+  height: 42px;
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  height: calc(1.5em + 0.75rem + 2px);
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #495057;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+
+
+.contact-clean form .btn-primary {
+  background-color: #055ada !important;
+  margin-top: 15px;
+  color: #fff;
+}
+
+.btn:not(:disabled):not(.disabled) {
+  cursor: pointer;
+}
+
+.contact-clean form .btn {
+  padding: 16px 32px;
+  border: none;
+  background: none;
+  box-shadow: none;
+  text-shadow: none;
+  opacity: 0.7;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  line-height: 1;
+  outline: none !important;
+}
+
+.contact-clean form textarea.form-control {
+  min-height: 100px;
+  max-height: 260px;
+  padding-top: 10px;
+  resize: vertical;
+}

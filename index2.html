@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inscription au Marathon</title>
+</head>
+<body>
+    <h1>Inscription au Marathon</h1>
+    <form action="traitement.php" method="POST">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required><br><br>
+
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" name="prenom" required><br><br>
+
+        <label for="email">Adresse Email :</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="telephone">Téléphone :</label>
+        <input type="tel" id="telephone" name="telephone"><br><br>
+
+        <label for="date_naissance">Date de Naissance :</label>
+        <input type="date" id="date_naissance" name="date_naissance" required><br><br>
+
+        <label for="sexe">Sexe :</label>
+        <input type="radio" id="homme" name="sexe" value="Homme" required>
+        <label for="homme">Homme</label>
+        <input type="radio" id="femme" name="sexe" value="Femme" required>
+        <label for="femme">Femme</label><br><br>
+
+        <label for="categorie">Catégorie :</label>
+        <select id="categorie" name="categorie">
+            <option value="10k">10 kilomètres</option>
+            <option value="21k">Semi-marathon (21 kilomètres)</option>
+            <option value="42k">Marathon (42 kilomètres)</option>
+        </select><br><br>
+
+        <label for="commentaire">Commentaire :</label><br>
+        <textarea id="commentaire" name="commentaire" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="S'inscrire">
+    </form>
+</body>
+</html>
