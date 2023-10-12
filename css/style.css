@@ -145,11 +145,11 @@ section {
 /* Background images */
 .section-a {
   /* TODO 8 https://www.w3schools.com/cssref/pr_background-image.php */
- background-image :url('../img/section-a.webp');
+ background-image :url('/img/fond\ running.jpg');
 }
 
 .section-b {
-  background-image: url('../img/section-d.webp');
+  background-image: url('/img/fond\ running2.png');
 }
 
 
@@ -339,20 +339,6 @@ footer ul li a:hover {
 .mobile-main-menu ul li a:hover {
   color: #aaa;
 }
-
-/* Inner Pages */
-.bg-falcon-9 {
-  background-image: url('../img/falcon-9.webp');
-}
-
-.bg-falcon-heavy {
-  background-image: url('../img/falcon-heavy.webp');
-}
-
-.bg-dragon {
-  background-image: url('../img/dragon.webp');
-}
-
 .section-animate {
   animation: fadeIn 2s ease-in-out;
 }
