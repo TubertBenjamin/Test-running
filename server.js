@@ -18,12 +18,12 @@ app.get('/', (req, res) => {
 
 // http://127.0.0.1:3003/signIn 
 app.get('/signIn', (req, res) => {
-  res.sendFile(path.join(__dirname, 'signIn.html'));
+  res.sendFile(path.join(__dirname, 'signin.html'));
 });
 
 // http://127.0.0.1:3003/signUp 
 app.get('/signUp', (req, res) => {
-  res.sendFile(path.join(__dirname, 'signUp.html'));
+  res.sendFile(path.join(__dirname, 'signup.html'));
 });
 
 //Users @ http://127.0.0.1:3003/get/user
