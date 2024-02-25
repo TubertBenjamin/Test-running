@@ -132,10 +132,10 @@ section {
 
 /* Background images */
 .section-a {
-  background-image: url("../img/section-a.webp");
+  background-image: url("/img/fond\ running.jpg");
 }
 .section-b {
-  background-image: url("../img/section-d.webp");
+  background-image: url("/img/fond\ running2.png");
 }
 
 .btn {
@@ -519,11 +519,20 @@ footer ul li a:hover {
 
 /****** Bootstrap ****/
 .invisible {
-  visibility: hidden !important;
+  visibility: hidden!important;
+  color:red;
 }
-
 .text-danger {
-  color: #dc3545 !important;
+color: red!important;
+}
+.text-valide {
+color: lime!important;
+}
+.border-danger {
+border: 2px solid red!important;
+}
+.border-valide {
+border :2px solid lime!important;
 }
 
 .form-group {
