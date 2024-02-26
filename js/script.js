@@ -106,9 +106,10 @@ function verifierFormulaire1 () {
   }
   let email = document.getElementById('email');
 
-  if (email.value == "3" || !email.value.includes('@') || email.value == "3" ||  !email.value.includes('.')) {
+  if (email.value.length > 7) {
     email.classList.add('border-danger');
     email.classList.remove('border-valide')
+    alert("please enter email with min 8 caractere");
     
   } 
   else {
@@ -116,19 +117,39 @@ function verifierFormulaire1 () {
     email.classList.add('border-valide');
   }
 
+  
+  if(!email.value.includes('@')){
+    email.classList.add('border-danger');
+    email.classList.remove('border-valide')
+    alert("please enter email with  @ caractere");
+  } 
+  else{
+    email.classList.remove('border-danger');
+    email.classList.add('border-valide');
+  }
+  if(!email.value.includes('.')){
+    email.classList.add('border-danger');
+    email.classList.remove('border-valide')
+    alert("please enter email with  . caractere");
+  }
+  else{
+    email.classList.remove('border-danger');
+    email.classList.add('border-valide');
+  }
 
-   let cocher = document.getElementById('formCheck-1');
-   let age =document.getElementById('label')
+
+  let cocher = document.getElementById('formCheck-1');
+  let age =document.getElementById('label')
 
 
-   if(!cocher.checked){
+  if(!cocher.checked){
     age.classList.add('text-danger');
     age.classList.remove('text-valide');
-   }else{ if(cocher.checked){
+  } else{ if(cocher.checked){
     age.classList.remove('text-danger');
     age.classList.add('text-valide');
-   }
   }
+}
    
 }
 
@@ -146,11 +167,13 @@ function verifierFormulaire2 () {
     password.classList.add('border-valide');
     pwd.classList.add('invisible');
   }
+  
   let email = document.getElementById('email');
 
-  if (email.value === "" || !email.value.includes('@') || !email.value.includes('.')) {
+  if (email.value.length > 7) {
     email.classList.add('border-danger');
     email.classList.remove('border-valide')
+    alert("please enter email with min 8 caractere");
     
   } 
   else {
@@ -158,17 +181,27 @@ function verifierFormulaire2 () {
     email.classList.add('border-valide');
   }
 
-
+  
+  if(!email.value.includes('@')){
+  email.classList.add('border-danger');
+    email.classList.remove('border-valide')
+    alert("please enter email with  @ caractere");
+  }
+  else{
+    email.classList.remove('border-danger');
+    email.classList.add('border-valide');
+  }
+  if(!email.value.includes('.')){
+    email.classList.add('border-danger');
+    email.classList.remove('border-valide')
+    alert("please enter email with  . caractere");
+  }
+  else{
+  email.classList.remove('border-danger');
+    email.classList.add('border-valide');
+  }
 }
 
-
-
-/*
- * The verifierFormulaire function checks the results
- * of both the email and password validation. If there are any errors,
- * it concatenates the error messages and displays them in an alert.
- * If there are no errors, it returns true.
- */
 function verifierFormulaire() {
   inputs = getUserFromSignIn();
   const email = inputs.email;
