@@ -55,17 +55,19 @@ function verifEmail(_email) {
     alert("please enter email with min 8 caractere");
     _email.style.borderColor = "red";
     return !isValide;
-  } else {
-    for (let i = 0; i < _email.value.length; i++) {
-      if (_email.value[i] == "@") {
-        _email.style.borderColor = "green";
-        return isValide;
-      }
-    }
   }
-
-  _email.style.borderColor = "red";
-  alert("please enter a valid email format with @");
-
-  return !isValide;
+    if (_email.value[i] == "@") {
+      _email.style.borderColor = "green";
+      return isValide;
+    }else{
+      alert("please enter email with  @ caractere");
+      _email.style.borderColor="red";
+    }
+  if(!_email.value.includes('.')){
+      alert("please enter email with . caractere");
+      _email.style.borderColor="red";
+  }else{
+      _email.style.borderColor="green";
+      return isValide;
+    }
 }
